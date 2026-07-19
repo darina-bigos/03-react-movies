@@ -5,8 +5,8 @@ import MovieGrid from "./components/MovieGrid/MovieGrid";
 import Loader from "./components/Loader/Loader";
 import ErrorMessage from "./components/ErrorMessage/ErrorMessage";
 import MovieModal from "./components/MovieModal/MovieModal";
-import { fetchMovies } from "./components/services/movieService";
-import { type Movie } from "./components/types/movie";
+import { fetchMovies } from "./services/movieService";
+import { type Movie } from "./types/movie";
 
 export default function App() {
   const [movies, setMovies] = useState<Movie[]>([]);
